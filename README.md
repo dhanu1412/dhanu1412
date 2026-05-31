@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+[![freeCodeCamp Certification](https://img.shields.io/badge/freeCodeCamp-Responsive_Web_Design-blue?style=for-the-badge&logo=freecodecamp)](https://www.freecodecamp.org/certification/dhanushreeg/responsive-web-design-v9)
 <!--
 **dhanu1412/dhanu1412** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
